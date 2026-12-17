@@ -54,10 +54,23 @@ nav a {
     text-decoration: none;
     margin-left: 25px;
     font-size: 14px;
+    transition: color 0.2s;
 }
 
 nav a:hover {
     color: #60a5fa;
+}
+
+nav a.project-link {
+    color: #93c5fd;
+    border: 1px solid #294366;
+    padding: 8px 14px;
+    border-radius: 6px;
+}
+
+nav a.project-link:hover {
+    background: #1e3a5f;
+    color: #ffffff;
 }
 
 /* HERO */
@@ -226,11 +239,16 @@ footer {
 @media (max-width: 700px) {
     .nav-content {
         flex-direction: column;
-        gap: 15px;
+        gap: 18px;
     }
 
     nav a {
-        margin: 0 9px;
+        margin: 0 7px;
+    }
+
+    nav a.project-link {
+        display: inline-block;
+        margin-top: 8px;
     }
 
     .hero {
@@ -265,6 +283,7 @@ footer {
 <a href="#about">About</a>
 <a href="#expertise">Expertise</a>
 <a href="#teaching">Teaching</a>
+<a href="website-project-plan.html" class="project-link">Project Plan</a>
 </div>
 
 </div>
