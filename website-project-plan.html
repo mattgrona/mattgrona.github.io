@@ -1,0 +1,563 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Website Project Plan | ICT Learning Resources</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f6fa;
+    color: #303b4b;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    width: 92%;
+    margin: auto;
+}
+
+header {
+    background: #101d32;
+    color: white;
+    padding: 48px 0;
+    border-bottom: 4px solid #3b82f6;
+}
+
+.eyebrow {
+    color: #93c5fd;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #c3d0e0;
+    max-width: 700px;
+    font-size: 16px;
+}
+
+main {
+    padding: 35px 0 60px;
+}
+
+section {
+    background: white;
+    padding: 27px 30px;
+    margin-bottom: 22px;
+    border: 1px solid #e0e6ee;
+    border-radius: 9px;
+}
+
+h2 {
+    color: #183354;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    color: #24558a;
+    font-size: 16px;
+    margin: 20px 0 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul, ol {
+    padding-left: 22px;
+    margin: 10px 0 15px;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+.intro {
+    color: #536276;
+}
+
+.highlight {
+    background: #edf5ff;
+    border-left: 4px solid #3b82f6;
+    padding: 15px 18px;
+    margin: 18px 0;
+    border-radius: 4px;
+}
+
+.note {
+    background: #f0f7f3;
+    border-left: 4px solid #26976a;
+    padding: 14px 18px;
+    margin: 15px 0;
+}
+
+.structure {
+    background: #101d32;
+    color: #dce8f8;
+    padding: 22px;
+    border-radius: 7px;
+    overflow-x: auto;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.8;
+    white-space: pre;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #f7f9fc;
+    border: 1px solid #e1e8f0;
+    border-radius: 7px;
+    padding: 17px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.phase {
+    border-left: 3px solid #3b82f6;
+    padding: 3px 0 5px 17px;
+    margin: 20px 0;
+}
+
+.phase strong {
+    color: #183354;
+}
+
+code {
+    background: #edf1f6;
+    padding: 2px 5px;
+    border-radius: 3px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+footer {
+    background: #101d32;
+    color: #aab8ca;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 13px;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    section {
+        padding: 22px 18px;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="container">
+    <div class="eyebrow">Project documentation</div>
+    <h1>ICT Learning Resources</h1>
+    <p>
+        Project plan and development guidelines for a digital
+        learning library covering vocational ICT education.
+    </p>
+</div>
+</header>
+
+<main class="container">
+
+<!-- PURPOSE -->
+
+<section>
+<h2>1. Project Purpose</h2>
+
+<p class="intro">
+The purpose of this project is to create a digital learning
+library for vocational ICT students. The website will provide
+easy access to learning materials, technical information,
+practical guides and educational resources.
+</p>
+
+<p>
+The website will initially focus on two vocational
+qualification units:
+</p>
+
+<ul>
+<li><strong>Installation of Network Equipment</strong></li>
+<li><strong>Data Network Cabling</strong> (planned for a later stage)</li>
+</ul>
+
+<div class="highlight">
+<strong>Main objective:</strong><br>
+Create a structured, accessible and easy-to-maintain
+resource library where students can independently find
+the information they need during their studies.
+</div>
+
+<p>
+The website will be hosted using GitHub Pages and built
+primarily with HTML and CSS. No database or content
+management system is required.
+</p>
+</section>
+
+
+<!-- WEBSITE STRUCTURE -->
+
+<section>
+<h2>2. Website Structure</h2>
+
+<p>
+The website will have a common homepage presenting the
+learning library and linking to the different qualification
+units and shared resources.
+</p>
+
+<div class="structure">mattgrona.github.io/
+│
+├── index.html
+│
+├── installation-av-datnatsutrustning/
+│   ├── index.html
+│   ├── 01-introduktion/
+│   ├── 02-natverkskomponenter/
+│   ├── 03-verktyg/
+│   ├── 04-planering/
+│   ├── 05-installation/
+│   ├── 06-konfigurering/
+│   ├── 07-tradlosa-natverk/
+│   └── 08-natverkssakerhet/
+│
+├── kablage-for-datanat/
+│   └── index.html
+│
+├── shared-resources/
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+│
+├── website-project-plan.html
+├── README.md
+└── _config.yml</div>
+
+<h3>How the structure works</h3>
+
+<ul>
+<li><strong>index.html:</strong> Main homepage.</li>
+<li><strong>Qualification folders:</strong> Separate sections for each qualification unit.</li>
+<li><strong>Subject folders:</strong> Organised learning topics within each unit.</li>
+<li><strong>shared-resources:</strong> Common resources used across different subjects.</li>
+<li><strong>assets:</strong> Shared CSS files and images.</li>
+</ul>
+
+<div class="note">
+The folder structure is a proposed starting point.
+Subject names and numbering can be adjusted to match
+the final course organisation.
+</div>
+</section>
+
+
+<!-- CONTENT TYPES -->
+
+<section>
+<h2>3. Types of Learning Resources</h2>
+
+<p>
+The library should distinguish between different types
+of educational material.
+</p>
+
+<div class="card-grid">
+
+<div class="card">
+<h3>Theory &amp; Learning Material</h3>
+<p>
+Explanations, technical concepts, networking protocols,
+standards and theoretical knowledge.
+</p>
+</div>
+
+<div class="card">
+<h3>Practical Guides</h3>
+<p>
+Step-by-step technical guides for equipment,
+configuration, operating systems and software tools.
+</p>
+</div>
+
+<div class="card">
+<h3>Exercises &amp; Learning Activities</h3>
+<p>
+Practical assignments, H5P activities, knowledge tests
+and learning exercises.
+</p>
+</div>
+
+<div class="card">
+<h3>Technical Reference</h3>
+<p>
+Reusable technical documentation, reference information,
+manuals and common instructions.
+</p>
+</div>
+
+</div>
+</section>
+
+
+<!-- QUALIFICATION UNIT -->
+
+<section>
+<h2>4. Installation of Network Equipment</h2>
+
+<p>
+This will be the first fully developed section of the
+website. It will contain the learning material and
+resources related to the installation and configuration
+of network equipment.
+</p>
+
+<h3>Proposed subject structure</h3>
+
+<ol>
+<li>Introduction to Networking</li>
+<li>Network Equipment and Configuration</li>
+<li>Tools and Measuring Instruments</li>
+<li>Planning and Documentation</li>
+<li>Physical Installation</li>
+<li>Network Configuration</li>
+<li>Wireless Networks and Smart Home</li>
+<li>Network Security</li>
+</ol>
+
+<p>
+Each subject should have its own landing page containing
+links to the relevant theory, guides, practical resources
+and learning activities.
+</p>
+
+<div class="highlight">
+The existing course structure and learning materials
+should be reused wherever possible. The website should
+not create unnecessary duplicate content.
+</div>
+</section>
+
+
+<!-- CABLING -->
+
+<section>
+<h2>5. Data Network Cabling</h2>
+
+<p>
+This qualification unit will be added at a later stage.
+It will have its own independent section and subject structure.
+</p>
+
+<p>
+The section may include topics such as:
+</p>
+
+<ul>
+<li>Copper cabling systems</li>
+<li>Fibre optic cabling</li>
+<li>Connectors and components</li>
+<li>Installation methods</li>
+<li>Measurement and testing</li>
+<li>Documentation and measurement reports</li>
+<li>Standards and requirements</li>
+</ul>
+
+<p>
+The structure will be developed separately when work
+on this qualification unit begins.
+</p>
+</section>
+
+
+<!-- TECHNICAL -->
+
+<section>
+<h2>6. Technical Implementation</h2>
+
+<h3>Hosting</h3>
+<p>
+GitHub Pages will host the website using the repository
+<code>mattgrona.github.io</code>.
+</p>
+
+<h3>Development</h3>
+<ul>
+<li>HTML for page content and structure.</li>
+<li>CSS for layout, colours and typography.</li>
+<li>GitHub for file storage and version control.</li>
+<li>GitHub Pages for automatic website publishing.</li>
+</ul>
+
+<h3>Shared design</h3>
+<p>
+A common CSS file should control the visual appearance
+of all pages. This makes it possible to update the design
+without editing every individual HTML page.
+</p>
+
+<h3>Navigation</h3>
+<p>
+All pages should have a consistent navigation system
+with links back to the homepage and the relevant
+qualification section.
+</p>
+
+<h3>H5P and interactive material</h3>
+<p>
+Interactive learning material can be included as
+separate pages or embedded where supported.
+Links to external learning resources can also be used.
+</p>
+
+</section>
+
+
+<!-- DEVELOPMENT PLAN -->
+
+<section>
+<h2>7. Development Plan</h2>
+
+<div class="phase">
+<strong>Phase 1 – Website Foundation</strong>
+<p>
+Create the homepage, common visual design,
+navigation and basic folder structure.
+</p>
+</div>
+
+<div class="phase">
+<strong>Phase 2 – Network Equipment</strong>
+<p>
+Create the main page for Installation of Network Equipment
+and organise its subject sections.
+</p>
+</div>
+
+<div class="phase">
+<strong>Phase 3 – Learning Content</strong>
+<p>
+Move existing learning material into the website.
+Create theory pages, practical guides and links
+to exercises and H5P activities.
+</p>
+</div>
+
+<div class="phase">
+<strong>Phase 4 – Shared Resources</strong>
+<p>
+Create a common reference library with reusable
+technical documentation and instructions.
+</p>
+</div>
+
+<div class="phase">
+<strong>Phase 5 – Data Network Cabling</strong>
+<p>
+Add the second qualification unit with its own
+subject structure and learning resources.
+</p>
+</div>
+
+</section>
+
+
+<!-- PRINCIPLES -->
+
+<section>
+<h2>8. Design and Development Principles</h2>
+
+<ul>
+<li><strong>Simple navigation:</strong> Students should quickly find the right information.</li>
+<li><strong>Consistent design:</strong> All pages should follow the same visual identity.</li>
+<li><strong>Practical focus:</strong> Content should support real technical work and vocational learning.</li>
+<li><strong>Clear organisation:</strong> Separate theory, practical guides and exercises.</li>
+<li><strong>Reusable content:</strong> Avoid unnecessary duplication of material.</li>
+<li><strong>Responsive design:</strong> Pages should work on computers, tablets and mobile devices.</li>
+<li><strong>Easy maintenance:</strong> New pages and resources should be easy to add.</li>
+<li><strong>Independent access:</strong> Students should be able to access the learning library without navigating through the entire course structure.</li>
+</ul>
+
+<div class="note">
+The website is intended as a learning resource library.
+It complements the official course environment and does
+not replace course administration or assessment.
+</div>
+</section>
+
+
+<!-- FINAL GOAL -->
+
+<section>
+<h2>9. Final Goal</h2>
+
+<p class="intro">
+The long-term goal is to build a comprehensive digital
+ICT learning library that supports vocational education
+and provides students with a clear and accessible
+collection of technical learning resources.
+</p>
+
+<div class="highlight">
+<strong>One website. Two qualification units.
+A shared library of technical knowledge.</strong>
+</div>
+
+<p>
+The project should grow gradually, starting with
+Installation of Network Equipment and expanding
+to Data Network Cabling when the time is right.
+</p>
+</section>
+
+</main>
+
+<footer>
+<div class="container">
+<p>ICT Learning Resources · Project Documentation</p>
+<p>Mathias Grönqvist · Prakticum · 2026</p>
+</div>
+</footer>
+
+</body>
+</html>
