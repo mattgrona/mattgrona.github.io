@@ -1,219 +1,428 @@
 
-<div style="max-width:900px; margin:0 auto; padding:10px 15px; font-family:Arial,sans-serif; font-size:15px; line-height:1.5; color:#333;">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<h2 style="font-size:22px; color:#245580; margin:0 0 15px 0;">
-H5P Interactive Book – skapa interaktiva teorisidor
-</h2>
+<title>Mathias Grönqvist | ICT Educator</title>
 
-<p>
-Det finns faktiskt en möjlighet att skapa snygga, interaktiva undervisningsmaterial utan att skolan behöver köpa en ny utbildningsplattform. Med H5P kan du bygga digitala teorisidor med text, bilder, tabeller och interaktiva kunskapstest.
-</p>
+<meta name="description" content="Mathias Grönqvist – Vocational ICT Teacher focusing on network technology, practical learning and ICT education.">
 
-<div style="background:#edf4fa; border-left:4px solid #3478ad; padding:13px 16px; margin:18px 0; border-radius:4px;">
-<strong>Det intressanta:</strong><br>
-Itslearning har stöd för H5P. Det kan innebära att du kan skapa interaktivt material och använda det direkt i dina befintliga Itslearning-kurser.
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0b1220;
+    color: #e5eaf2;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* NAVIGATION */
+
+nav {
+    padding: 25px 0;
+    border-bottom: 1px solid #202c40;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #ffffff;
+}
+
+nav a {
+    color: #aab8ca;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 510px;
+    display: flex;
+    align-items: center;
+    background:
+    radial-gradient(ellipse at 85% 50%,
+    rgba(37,99,235,0.18), transparent 55%);
+}
+
+.hero-content {
+    max-width: 750px;
+    padding: 85px 0;
+}
+
+.eyebrow {
+    color: #60a5fa;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.12;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 22px;
+    color: #93c5fd;
+    margin-bottom: 25px;
+}
+
+.hero-text {
+    color: #aab8ca;
+    font-size: 17px;
+    max-width: 650px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.tag {
+    padding: 7px 15px;
+    border: 1px solid #294366;
+    border-radius: 30px;
+    color: #bfdbfe;
+    font-size: 13px;
+    background: rgba(30,58,95,0.25);
+}
+
+/* SECTIONS */
+
+section {
+    padding: 75px 0;
+}
+
+.section-label {
+    color: #60a5fa;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 22px;
+}
+
+.intro {
+    color: #aab8ca;
+    max-width: 780px;
+    font-size: 16px;
+}
+
+.about {
+    background: #111c2e;
+    border-top: 1px solid #202c40;
+    border-bottom: 1px solid #202c40;
+}
+
+/* CARDS */
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.card {
+    background: #111c2e;
+    border: 1px solid #24354d;
+    border-radius: 12px;
+    padding: 27px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    border-color: #3b82f6;
+    transform: translateY(-4px);
+}
+
+.card-icon {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #ffffff;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #9eafc5;
+    font-size: 14px;
+}
+
+/* TEACHING */
+
+.teaching {
+    background: #111c2e;
+}
+
+.teaching-text {
+    max-width: 800px;
+    color: #aab8ca;
+}
+
+.quote {
+    border-left: 3px solid #3b82f6;
+    padding: 18px 25px;
+    margin-top: 30px;
+    color: #dbeafe;
+    font-size: 19px;
+    font-style: italic;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 35px 0;
+    border-top: 1px solid #202c40;
+    color: #718198;
+    font-size: 13px;
+    text-align: center;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .nav-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 9px;
+    }
+
+    .hero {
+        min-height: auto;
+    }
+
+    .hero-content {
+        padding: 75px 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+<div class="container nav-content">
+
+<div class="logo">MG.</div>
+
+<div>
+<a href="#about">About</a>
+<a href="#expertise">Expertise</a>
+<a href="#teaching">Teaching</a>
 </div>
 
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">1. Vad är H5P Interactive Book?</h3>
+</div>
+</nav>
 
-<!-- LÄGG IN BILD HÄR -->
 
-<p>
-H5P är ett verktyg för att skapa interaktivt digitalt undervisningsmaterial.
-</p>
+<!-- HERO SECTION -->
 
-<p>
-H5P Interactive Book är en särskild innehållstyp där du bygger en hel digital lärobok eller ett kapitel med flera sidor.
-</p>
+<header class="hero">
+<div class="container">
 
-<p>Du kan exempelvis skapa:</p>
+<div class="hero-content">
 
-<ul>
-<li>Text med rubriker och underrubriker.</li>
-<li>Bilder och illustrationer.</li>
-<li>Informationsrutor.</li>
-<li>Tabeller.</li>
-<li>Flervalsfrågor.</li>
-<li>Sant eller falskt-frågor.</li>
-<li>Frågor med automatisk återkoppling.</li>
-<li>Sammanfattande kunskapstest.</li>
-</ul>
-
-<p>
-Det fina är att du inte behöver programmera JavaScript själv. H5P har färdiga interaktiva funktioner som du lägger in i materialet.
-</p>
-
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">2. Kostar H5P något?</h3>
-
-<p>
-Det beror på hur du använder det.
-</p>
-
-<table style="width:100%; border-collapse:collapse; margin:12px 0; font-size:14px;">
-<tr style="background:#edf2f6;">
-<th style="padding:10px; text-align:left; border:1px solid #ddd;">Lösning</th>
-<th style="padding:10px; text-align:left; border:1px solid #ddd;">Kostnad</th>
-</tr>
-<tr>
-<td style="padding:10px; border:1px solid #ddd;">H5P som teknik</td>
-<td style="padding:10px; border:1px solid #ddd;">Gratis och öppen källkod</td>
-</tr>
-<tr>
-<td style="padding:10px; border:1px solid #ddd;">H5P.org</td>
-<td style="padding:10px; border:1px solid #ddd;">Gratis testmiljö med begränsningar</td>
-</tr>
-<tr>
-<td style="padding:10px; border:1px solid #ddd;">H5P.com</td>
-<td style="padding:10px; border:1px solid #ddd;">Betald molntjänst</td>
-</tr>
-<tr>
-<td style="padding:10px; border:1px solid #ddd;">Lumi Desktop</td>
-<td style="padding:10px; border:1px solid #ddd; color:#27834a;"><strong>Gratis</strong></td>
-</tr>
-<tr>
-<td style="padding:10px; border:1px solid #ddd;">Lumi Cloud</td>
-<td style="padding:10px; border:1px solid #ddd;">Gratisversion och betalversion</td>
-</tr>
-</table>
-
-<p>
-H5P.com är alltså inte samma sak som gratis H5P. Det är en kommersiell tjänst med egen hosting och integrationer.
-</p>
-
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">3. Lumi – ett gratis program för att skapa H5P-material</h3>
-
-<!-- LÄGG IN BILD HÄR -->
-
-<p>
-Jag vill särskilt presentera <strong>Lumi</strong>. Det är ett gratis program som du installerar på din Windows-dator.
-</p>
-
-<p>
-Du skapar ditt H5P-material i Lumi och exporterar det som en <strong>.h5p-fil</strong>. Den filen kan sedan laddas upp i Itslearning, förutsatt att skolans administratör har aktiverat H5P-stödet.
-</p>
-
-<p>Det innebär:</p>
-
-<ul>
-<li>Ingen ny betald plattform behövs.</li>
-<li>Du behöver inte skapa en egen webbplats.</li>
-<li>Du behöver inte programmera.</li>
-<li>Du kan arbeta offline.</li>
-<li>Du kan skapa Interactive Books och andra interaktiva övningar.</li>
-</ul>
-
-<div style="background:#e8f4eb; border-left:4px solid #398653; padding:14px 16px; margin:16px 0; border-radius:4px;">
-<strong>Ladda ner Lumi Desktop</strong>
-<p style="margin:7px 0;">
-Programmet finns för Windows och är gratis att använda.
-</p>
-<a href="https://lumi.education/sv/lumi-h5p-offline-skrivbordsredigerare/" target="_blank" style="color:#245580; font-weight:bold;">Besök Lumi och ladda ner programmet</a>
+<div class="eyebrow">
+Education · Technology · Networking
 </div>
 
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">4. Så skulle arbetsflödet kunna se ut</h3>
+<h1>Mathias Grönqvist</h1>
 
-<div style="border:1px solid #d5dce3; border-radius:8px; padding:16px; margin:14px 0;">
-
-<div style="text-align:center; padding:10px;">
-<strong style="font-size:17px; color:#245580;">1. Skapa materialet i Lumi</strong>
-<p style="margin:6px 0;">Bygg teorisidor, lägg in bilder, tabeller och interaktiva frågor.</p>
+<div class="subtitle">
+Vocational ICT Teacher
 </div>
 
-<div style="text-align:center; color:#8a9aaa; font-size:23px;">↓</div>
+<p class="hero-text">
+Connecting technology and education through practical
+learning, curiosity and problem-solving.
 
-<div style="background:#edf4fa; border-radius:6px; padding:14px; text-align:center;">
-<strong style="font-size:17px; color:#245580;">2. Exportera som .h5p</strong>
-<p style="margin:6px 0;">Spara den färdiga aktiviteten som en H5P-fil.</p>
-</div>
+I teach the next generation of ICT professionals,
+with a focus on computer networks, networking equipment
+and modern IT infrastructure.
+</p>
 
-<div style="text-align:center; color:#8a9aaa; font-size:23px;">↓</div>
-
-<div style="text-align:center; padding:10px;">
-<strong style="font-size:17px; color:#245580;">3. Ladda upp i Itslearning</strong>
-<p style="margin:6px 0;">Lägg till H5P som en resurs i kursen.</p>
-</div>
-
-<div style="text-align:center; color:#8a9aaa; font-size:23px;">↓</div>
-
-<div style="background:#e8f4eb; border-radius:6px; padding:14px; text-align:center;">
-<strong style="font-size:17px; color:#27834a;">4. Studerande öppnar materialet</strong>
-<p style="margin:6px 0;">De läser teorin, svarar på frågor och får återkoppling.</p>
+<div class="tags">
+<span class="tag">Network Technology</span>
+<span class="tag">ICT Education</span>
+<span class="tag">Practical Learning</span>
+<span class="tag">IT Infrastructure</span>
 </div>
 
 </div>
+</div>
+</header>
 
-<p>
-Itslearning dokumenterar uppladdning av .h5p-filer från datorn, OneDrive eller egna filer. Det finns även stöd för att visa H5P direkt i en vanlig kurssida.
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+<div class="container">
+
+<div class="section-label">A little about me</div>
+
+<h2>Technology meets education</h2>
+
+<p class="intro">
+I am a vocational ICT teacher at Prakticum in Finland,
+where I teach students the practical and theoretical
+skills needed in the information and communication
+technology field.
+
+My teaching focuses particularly on network technology,
+installation and configuration of network equipment,
+troubleshooting and understanding how modern networks work.
+
+I believe that technology is best understood by exploring
+it, experimenting with it and solving real-world problems.
 </p>
 
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">5. Två olika sätt att använda H5P i Itslearning</h3>
+</div>
+</section>
 
-<p>
-Itslearning har stöd för två olika användningssätt:
+
+<!-- EXPERTISE -->
+
+<section id="expertise">
+<div class="container">
+
+<div class="section-label">Areas of expertise</div>
+
+<h2>What I work with</h2>
+
+<p class="intro">
+My work combines networking, hardware, software and
+practical technical education.
 </p>
 
-<div style="border:1px solid #d5dce3; border-radius:7px; padding:14px; margin:12px 0;">
-<strong style="color:#245580;">A. H5P som fristående resurs</strong>
+<div class="cards">
+
+<div class="card">
+<div class="card-icon">🌐</div>
+<h3>Network Technology</h3>
 <p>
-Du lägger till H5P som en egen aktivitet i kursen. Det kan ge möjlighet till resultatrapportering och uppföljning av studerandes svar.
+TCP/IP, IPv4, subnetting, routing, switching,
+VLANs, wireless networks and network infrastructure.
 </p>
 </div>
 
-<div style="border:1px solid #d5dce3; border-radius:7px; padding:14px; margin:12px 0;">
-<strong style="color:#245580;">B. H5P som inbäddat innehåll</strong>
+<div class="card">
+<div class="card-icon">⚙️</div>
+<h3>Network Equipment</h3>
 <p>
-Du visar H5P direkt på en vanlig kurssida tillsammans med annat material. Resultatrapporteringen är mer begränsad.
+Installation, configuration and troubleshooting
+of routers, switches, access points and firewalls.
 </p>
 </div>
 
+<div class="card">
+<div class="card-icon">🛠️</div>
+<h3>Practical ICT</h3>
 <p>
-Båda alternativen kräver att administratören har aktiverat respektive funktion.
-</p>
-
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">6. Kontrollera om H5P är aktiverat i din Itslearning</h3>
-
-<p>
-Innan du installerar något är det bra att kontrollera om din skola redan har aktiverat H5P.
-</p>
-
-<div style="background:#edf4fa; border-left:4px solid #3478ad; padding:14px 16px; margin:14px 0; border-radius:4px;">
-<strong>Gör så här:</strong>
-<ol style="margin-bottom:5px;">
-<li>Gå in i en av dina Itslearning-kurser.</li>
-<li>Välj <strong>Lägg till resurs</strong>.</li>
-<li>Undersök om det finns ett alternativ som heter <strong>H5P</strong>.</li>
-</ol>
-</div>
-
-<p>
-Om alternativet finns kan vi börja bygga en riktig Interactive Book för exempelvis:
-</p>
-
-<div style="background:#e8f4eb; padding:13px 15px; border-radius:6px; margin:12px 0;">
-<strong style="color:#245580;">01 – Introduktion till datanät och nätverksteknik</strong>
-<p style="margin:7px 0 0 0;">
-Med teoritexter, illustrationer, nätverksexempel, IP-adresser, subnetting och interaktiva kunskapstest.
-</p>
-</div>
-
-<p>
-Om alternativet saknas kan du fråga skolans Itslearning-administratör om de två H5P-funktionerna kan aktiveras.
-</p>
-
-<h3 style="font-size:18px; color:#245580; margin-top:28px;">7. Läs mer</h3>
-
-<ul>
-<li><a href="https://h5p.org/content-types/interactive-book" target="_blank">H5P – Interactive Book</a></li>
-<li><a href="https://lumi.education/" target="_blank">Lumi – skapa H5P-material</a></li>
-<li><a href="https://learn.itslearning.com/" target="_blank">Itslearning – hjälp och dokumentation</a></li>
-</ul>
-
-<div style="border-top:2px solid #d5dce3; margin-top:25px; padding-top:15px;">
-<strong style="color:#245580;">Sammanfattning</strong>
-<p>
-H5P tillsammans med Lumi kan vara ett sätt att skapa interaktiva teorisidor utan att skolan behöver köpa ytterligare en utbildningsplattform. Det första steget är att kontrollera om H5P redan är tillgängligt i skolans Itslearning.
+Hands-on work with computers, operating systems,
+network tools, measurement equipment and IT systems.
 </p>
 </div>
 
 </div>
-```
+</div>
+</section>
+
+
+<!-- TEACHING PHILOSOPHY -->
+
+<section class="teaching" id="teaching">
+<div class="container">
+
+<div class="section-label">My approach</div>
+
+<h2>Learning by doing</h2>
+
+<p class="teaching-text">
+I believe effective vocational education should combine
+solid theoretical knowledge with practical experience.
+
+Students need opportunities to work independently,
+experiment with technology, make mistakes and find
+solutions.
+
+My goal is to create a learning environment where
+students develop technical skills, confidence and
+the ability to solve problems independently.
+</p>
+
+<div class="quote">
+"Understand the technology. Try it yourself.
+Learn by solving real problems."
+</div>
+
+</div>
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+<div class="container">
+<p>Mathias Grönqvist · Vocational ICT Teacher</p>
+<p>Finland · © 2026</p>
+</div>
+</footer>
+
+</body>
+</html>
